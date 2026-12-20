@@ -11,5 +11,11 @@ To write a Python program to read a string from the user and then print it.
 ## 🧾 Program
 
 ## Output
+men_stepped_on_the_moon=int(input())
+
+print(men_stepped_on_the_moon)
 
 ## Result
+<img width="439" height="258" alt="Screenshot (46)" src="https://github.com/user-attachments/assets/06a821ba-8641-4653-a905-b6012cf3946b" />
+
+
